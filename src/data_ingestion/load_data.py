@@ -70,3 +70,5 @@ def load_all_data():
     users = load_users()
 
     return ratings, movies, users
+
+
